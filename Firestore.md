@@ -1,0 +1,5 @@
+
+Collection: 
+Users
+- uid
+ - nickname
