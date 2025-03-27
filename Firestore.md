@@ -2,4 +2,4 @@
 Collection: 
 Users
 - uid
- - nickname
+ -- nickname
